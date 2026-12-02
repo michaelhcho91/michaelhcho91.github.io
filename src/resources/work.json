@@ -6,6 +6,7 @@
     "end": "",
     "location": "Bayside, NY (Remote)",
     "position": "Web Developer",
+    "link": "https://www.bumcsummercamp.com/",
     "keyPoints": [
       "Manage website content and design using custom HTML and CSS.",
       "Work together with VBS staff to improve user experience and increase registrations."
@@ -18,6 +19,7 @@
     "end": "October 2026",
     "location": "Remote",
     "position": "Software Engineer",
+    "link": "https://makingbiscuits.co/",
     "keyPoints": [
       "Improved user interactions for the Observe platform owned by CultureHouse using React, TypeScript, CSS, and HTML Canvas.",
       "Enhanced codebase quality to increase security, maintainability, and scalability."
@@ -30,6 +32,7 @@
     "end": "March 2025",
     "location": "Boston, MA (Remote)",
     "position": "Software Engineer",
+    "link": "https://www.brightcove.com/",
     "keyPoints": [
       "Developed and launched Cloud Playout FAST Scheduler, Next-Gen Live, and AI Metadata Enhancer, improving client workflows and driving a 20% increase in contract renewals/client retention.",
       "Integrated Claude AI into media management systems to automate client’s metadata tagging, reducing manual overhead and optimizing productivity by 35%.",
@@ -44,6 +47,7 @@
     "end": "March 2025",
     "location": "Stamford, CT (Remote)",
     "position": "Software Engineer",
+    "link": "https://www.gartner.com/peer-insights/home",
     "keyPoints": [
       "Overhauled several pages from WordPress/legacy React architecture to modernize the UI/UX as well as improve scalability, maintainability, and user interactions.",
       "Strengthened SEO for categories, marketing, product listing, and reviews pages, resulting in improved search ranking and a 40% increase in user interaction/conversion.",
@@ -57,6 +61,7 @@
     "end": "August 2019",
     "location": "Manhattan, NY",
     "position": "Technical Instructor",
+    "link": "https://www.appacademy.io/",
     "keyPoints": [
       "Conducted technical interviews assessing algorithmic aptitude and logical thinking in the applicants’ preferred language including JavaScript, Ruby, Python, and Java.",
       "Evaluated pair-programming abilities to assess collaboration and problem-solving under pressure."
@@ -69,6 +74,7 @@
     "end": "September 2018",
     "location": "Oakland Gardens, NY",
     "position": "Volunteer",
+    "link": "https://www.alleypond.org/",
     "keyPoints": [
       "Cared for various species of local wildlife including rabbits, snakes, birds, turtles, chinchillas, and lizards.",
       "Demonstrated proper animal handling to visitors of all ages from toddlers to adults.",
@@ -83,6 +89,7 @@
     "end": "July 2014",
     "location": "Flushing, NY",
     "position": "Assistant Manager",
+    "link": "https://parisbaguette.com/",
     "keyPoints": [
       "Managed day to day business operations and interactions between employees and customers.",
       "Supervised all employees and enforced safe practices in the work environment.",
@@ -96,6 +103,7 @@
     "end": "December 2012",
     "location": "Manhattan, NY",
     "position": "Patient Care Representative",
+    "link": "https://www.citymd.com/",
     "keyPoints": [
       "Handled registration and discharge of patients to ensure they felt welcome and prioritized.",
       "Coordinated with insurance companies for optimal patient healthcare.",

@@ -7,15 +7,16 @@ type ExtraType = {
   logo: string;
   duration: string;
   position: string;
+  link: string;
   keyPoints: string[];
 };
 
 const Extra = ({ item }: { item: ExtraType }) => {
-  const { name, school, logo, duration, position, keyPoints } = item;
+  const { name, school, logo, duration, position, link, keyPoints } = item;
 
   return (
     <li className="extra item">
-      <Logo logo={logo} alt={name} />
+      <Logo logo={logo} alt={name} link={link} />
 
       <div className="details">
         <IconLabel icon="user" label={position} mark />
