@@ -9,6 +9,12 @@ const Modal = ({
   isVisible: boolean;
   closeModal: () => void;
 }) => {
+  document.addEventListener("keydown", (event) => {
+    if (isVisible && event.key === "Escape") {
+      closeModal();
+    }
+  });
+
   if (isVisible) {
     return (
       <div className="modal-background" onClick={closeModal}>
