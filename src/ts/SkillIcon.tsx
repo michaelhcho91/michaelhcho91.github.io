@@ -6,6 +6,7 @@ const TIME_TO_COMPLETE = 2000;
 
 const SkillIcon = ({ label, icon }: { label: string; icon: string }) => {
   const [displayLabel, setDisplayLabel] = useState("");
+  const [isRendering, setIsRendering] = useState(true);
   const [isModalVisible, setModalVisible] = useState(false);
 
   useEffect(() => {
@@ -14,8 +15,11 @@ const SkillIcon = ({ label, icon }: { label: string; icon: string }) => {
 
     setTimeout(() => {
       if (length !== label.length) {
+        setIsRendering(true);
         const newLabel = displayLabel + label.slice(length, length + 1);
         setDisplayLabel(newLabel);
+      } else {
+        setIsRendering(false);
       }
     }, timeout);
   });
@@ -57,7 +61,13 @@ useEffect(() => {
         onClick={toggleModal}
         title="SkillIcon"
       />
-      <span onMouseEnter={resetDisplayLabel}>{displayLabel}</span>
+      <span
+        onMouseEnter={() => {
+          if (!isRendering) resetDisplayLabel();
+        }}
+      >
+        {displayLabel}
+      </span>
     </li>
   );
 };
