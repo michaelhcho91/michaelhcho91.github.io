@@ -19,6 +19,10 @@
 
   span {
     max-width: fit-content;
+
+    &:hover {
+      color: #e44c65;
+    }
   }
 
   @include breakpoints.for-md {
