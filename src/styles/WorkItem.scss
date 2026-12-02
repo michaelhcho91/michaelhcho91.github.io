@@ -9,9 +9,11 @@
     li {
       padding: 4px 0;
       max-width: fit-content;
+      transition: color 0.7s ease-out;
 
       &:hover {
         color: #e44c65;
+        transition: none;
       }
     }
   } // .key-points

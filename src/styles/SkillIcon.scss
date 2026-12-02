@@ -10,18 +10,22 @@
   i {
     margin-right: 4px;
     font-size: 24px;
+    transition: color 0.7s ease-out;
 
     &:hover {
       color: #e44c65;
+      transition: none;
       cursor: pointer;
     }
   }
 
   span {
     max-width: fit-content;
+    transition: color 0.7s ease-out;
 
     &:hover {
       color: #e44c65;
+      transition: none;
       cursor: default;
     }
   }

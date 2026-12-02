@@ -26,10 +26,12 @@
       h2 {
         color: #304352;
         margin: 0;
+        transition: color 0.7s ease-out;
 
         &:hover {
           color: #5e5e5e;
-          cursor: pointer;
+          transition: none;
+          cursor: default;
         }
       }
 
@@ -55,12 +57,15 @@
           color: #304352;
           padding: 5px 0;
           display: flex;
+          transition: color 0.7s ease-out;
 
           &:hover {
             color: #5e5e5e;
+            transition: none;
 
             .fa {
               color: #5e5e5e;
+              transition: none;
             }
           }
         } // a
@@ -71,6 +76,7 @@
           color: #304352;
           margin-left: 4px;
           width: 16px;
+          transition: color 0.7s ease-out;
         }
 
         @include breakpoints.for-sm {

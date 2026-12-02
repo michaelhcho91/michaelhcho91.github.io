@@ -2,6 +2,7 @@
   display: flex;
   margin: 4px 0;
   max-width: fit-content;
+  transition: color 0.7s ease-out;
 
   .fa {
     display: flex;
@@ -12,6 +13,7 @@
 
   &:hover {
     color: #e44c65;
+    transition: none;
 
     mark {
       background-image: linear-gradient(#304352, #304352);

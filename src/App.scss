@@ -17,6 +17,7 @@
 
   h1 {
     color: #e44c65;
+    cursor: default;
 
     @include breakpoints.for-sm {
       text-align: center;

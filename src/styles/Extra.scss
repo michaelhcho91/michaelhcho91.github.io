@@ -8,9 +8,11 @@
 
     li {
       padding: 4px 0;
+      transition: color 0.7s ease-out;
 
       &:hover {
         color: #e44c65;
+        transition: none;
       }
     }
   } // .key-points
