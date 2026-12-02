@@ -44,7 +44,7 @@ useEffect(() => {
     if (length !== label.length) {
       setIsRendering(true);
       const newLabel = displayLabel + label.slice(length, length + 1);
-      // Every (timeout) milliseconds, concatenate one more character to the displayLabel.
+      // Every {timeout} milliseconds, concatenate one more character to the 'displayLabel'.
       setDisplayLabel(newLabel);
     } else {
       setIsRendering(false);
