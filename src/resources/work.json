@@ -1,14 +1,26 @@
 [
   {
+    "company": "BUMC VBS Summer Camp",
+    "logo": "bumc",
+    "start": "August 2026",
+    "end": "",
+    "location": "Bayside, NY (Remote)",
+    "position": "Web Developer",
+    "keyPoints": [
+      "Manage website content and design using custom HTML and CSS.",
+      "Work together with VBS staff to improve user experience and increase registrations."
+    ]
+  },
+  {
     "company": "Making Biscuits Collective",
     "logo": "mb",
     "start": "July 2026",
-    "end": "",
+    "end": "October 2026",
     "location": "Remote",
     "position": "Software Engineer",
     "keyPoints": [
-      "Improve user interactions for the Observe platform using React, TypeScript, and HTML Canvas.",
-      "Enhance codebase quality to increase security, maintainability, and scalability."
+      "Improved user interactions for the Observe platform owned by CultureHouse using React, TypeScript, CSS, and HTML Canvas.",
+      "Enhanced codebase quality to increase security, maintainability, and scalability."
     ]
   },
   {
@@ -16,7 +28,7 @@
     "logo": "bc",
     "start": "October 2022",
     "end": "March 2025",
-    "location": "Boston, MA",
+    "location": "Boston, MA (Remote)",
     "position": "Software Engineer",
     "keyPoints": [
       "Developed and launched Cloud Playout FAST Scheduler, Next-Gen Live, and AI Metadata Enhancer, improving client workflows and driving a 20% increase in contract renewals/client retention.",
@@ -30,7 +42,7 @@
     "logo": "gpi",
     "start": "August 2019",
     "end": "March 2025",
-    "location": "Stamford, CT",
+    "location": "Stamford, CT (Remote)",
     "position": "Software Engineer",
     "keyPoints": [
       "Overhauled several pages from WordPress/legacy React architecture to modernize the UI/UX as well as improve scalability, maintainability, and user interactions.",
@@ -44,7 +56,7 @@
     "start": "May 2019",
     "end": "August 2019",
     "location": "Manhattan, NY",
-    "position": "Software Engineer Technical Instructor",
+    "position": "Technical Instructor",
     "keyPoints": [
       "Conducted technical interviews assessing algorithmic aptitude and logical thinking in the applicants’ preferred language including JavaScript, Ruby, Python, and Java.",
       "Evaluated pair-programming abilities to assess collaboration and problem-solving under pressure."
